@@ -4,10 +4,8 @@ This is the release checklist and messaging guide for the Not There Yet website.
 
 ## Release Status
 
-The website is aligned with the released v1.4 App Store listing as of August 10, 2026. The public listing shows
-Version 1.4, supports iOS and iPadOS 16 or later, and is available in the U.S., UK, Canadian, and Australian stores.
-The app provides selectable road-trip content for the United States and Great Britain; Canada and Australia are
-availability regions, not separate in-app content settings.
+On December 8, 2026, Apple listed v1.4 in the U.S., UK, and Canada. It supports iOS and iPadOS 16 or later.
+Players can choose United States or Great Britain road-trip content in the app, regardless of where they downloaded it.
 
 Until the next meaningful product release, change the site only to correct a factual error, resolve a production
 issue, complete App Store synchronization, or address a material accessibility problem. Avoid continuous copy or
