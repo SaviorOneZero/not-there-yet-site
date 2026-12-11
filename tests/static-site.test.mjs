@@ -93,3 +93,12 @@ test("canonical host, attribution, and irreplaceable content stay present", asyn
   const home = maintained[0];
   assert.equal([...home.matchAll(/assets\/screenshots\//g)].length, 7, "seven product screenshots must remain");
 });
+
+test("all main pages use the Sync33 support mailbox", async () => {
+  for (const page of Object.keys(metadata.pages)) {
+    const html = await read(page);
+    const addresses = Array.from(html.matchAll(/href="mailto:([^"?]+)/g), ([, address]) => address);
+    assert.ok(addresses.length > 0, `${page} needs a support link`);
+    for (const address of addresses) assert.equal(address, "help@sync33.com", page);
+  }
+});
