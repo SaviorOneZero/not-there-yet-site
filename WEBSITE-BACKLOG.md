@@ -4,9 +4,12 @@ Small, current follow-up items for the Not There Yet public website. Release pro
 
 Completed website work is tracked in Git history, release notes, and closed GitHub Issues rather than retained here indefinitely.
 
-## Open
+## Stabilization
 
-- Add a proper PNG `apple-touch-icon` when a clean 180x180 or 1024x1024 app icon source is available.
+1. **P1 — Complete the next release verification.** Run the post-deploy checklist on both hosts after the stabilization update reaches production. Use a browser that can reach the canonical site to verify the mobile App Store, Support, and Privacy journeys and keyboard focus.
+2. **P2 — Investigate the SafeBrowse classification.** On December 10, the test network showed a SafeBrowse warning for the canonical hostname. Independent U.S. and European checks verified trusted HTTPS, working Support and Privacy pages, and redirects on the canonical hostname. Keep the App Store's working GitHub Pages links while investigating the network-specific warning.
+
+The project coordinator records the tested revision and closes stabilization after CI and the post-deploy checks pass.
 
 ## Release maintenance
 

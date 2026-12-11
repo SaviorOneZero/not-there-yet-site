@@ -54,7 +54,7 @@ Capitalize **Adventure** only when referring to the product feature: “Start an
 
 Use these canonical game descriptions:
 
-- **License Plate Challenge:** Spot license plates from all 50 states.
+- **License Plate Challenge** (United States) asks players to spot license plates from all 50 states. Use **Number Plate Challenge** when describing the Great Britain version.
 - **Alphabet Hunt:** Find every letter from A to Z on signs, vehicles, and license plates.
 - **Vehicle Bingo:** Look for cars, trucks, buses, and other vehicles along the way.
 - **Roadside Oddities:** Discover giant objects, unusual landmarks, funny signs, and other roadside surprises.
@@ -92,7 +92,7 @@ Pages that change only when the product promise changes:
 - `about.html`: positioning, ways to play, supported devices, and trust messaging
 - `faq.html`: included games, devices, pricing model, offline behavior, and common questions
 - `support.html`: support topics, email address, and diagnostic guidance
-- `privacy.html`: data practices only; update its “Last updated” date whenever the policy wording changes
+- `privacy.html` records the effective date of the current privacy disclosures. Update the date when the disclosures materially change.
 
 Files that rarely change:
 
@@ -139,7 +139,7 @@ A submitted version may appear on the website before it appears in the public Ap
 - Merge the reviewed branch into `main` after the applicable release gates in `WEBSITE-BACKLOG.md` are complete,
   unless the product owner explicitly approves and documents a temporary cross-surface difference.
 - Vercel publishes the canonical product domain and GitHub Pages preserves the legacy project-site URLs; this repository has no framework or package build step.
-- After deployment, verify <https://savioronezero.github.io/not-there-yet-site/> and every public page listed below.
+- After deployment, follow the checks for both the canonical site and GitHub Pages below.
 
 ## Pre-Publish Checklist
 
@@ -149,9 +149,15 @@ A submitted version may appear on the website before it appears in the public Ap
 - Confirm every internal link, image, font, and email link resolves.
 - Check desktop and mobile layouts for overflow, clipping, unreadable text, and awkward wrapping.
 - Confirm page titles, descriptions, and Open Graph metadata reflect the current positioning.
+- Run `ruby scripts/validate-metadata.rb` and `node --test tests/static-site.test.mjs`.
 - Run `git diff --check` and review the complete diff.
-- Publish, then verify the deployed homepage, Release Notes, About, FAQ, Support, and Privacy pages.
-- Confirm the deployed screenshot assets load successfully.
+
+## Post-Deploy Checklist
+
+- Open the homepage, About, FAQ, Release Notes, Support, Privacy, and Age Suitability on both [the canonical Vercel site](https://not-there-yet.sync33.com/) and [the legacy GitHub Pages site](https://savioronezero.github.io/not-there-yet-site/). Confirm valid HTTPS on both hosts.
+- On Vercel, confirm `/support/` and `/privacy/` load directly, and verify that `/support.html` and `/privacy.html` redirect to them. On GitHub Pages, confirm both `.html` URLs load directly.
+- On each host, check that navigation, styling, fonts, screenshots, social preview, and the App Store badge load. On the clean Support and Privacy routes, check asset loading and navigation back to the homepage.
+- Follow the Developer Website and Privacy Policy links from the live App Store listing. Keep the existing destinations in App Store Connect while the canonical site has an HTTPS or routing issue.
 
 ## Completion Standard
 
