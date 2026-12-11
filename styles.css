@@ -380,7 +380,7 @@ h3 {
   padding: 0.45rem 0.7rem;
   border-radius: var(--radius);
   background: var(--accent-soft);
-  color: var(--accent-strong);
+  color: var(--accent-deep);
   font-weight: 700;
   margin-bottom: 1rem;
 }

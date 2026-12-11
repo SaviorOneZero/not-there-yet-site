@@ -1,10 +1,10 @@
 {
   "siteUrl": "https://not-there-yet.sync33.com",
   "siteName": "Not There Yet",
-  "defaultTitle": "Not There Yet. Family Road Trip Game",
-  "defaultDescription": "Play six family road-trip games on one shared iPhone or iPad. Play offline with road-trip content for the United States and Great Britain.",
+  "defaultTitle": "Not There Yet — Family road-trip games",
+  "defaultDescription": "Play six family road-trip games on one iPhone or iPad. Every game works offline, with content for the United States and Great Britain.",
   "socialImagePath": "/assets/not-there-yet-social-preview.png?v=3",
-  "socialImageAlt": "Not There Yet v1.4 family road trip game showing Road Crew members and a Resume Adventure screen",
+  "socialImageAlt": "Not There Yet showing Road Crew members and a Resume Adventure screen",
   "pages": {
     "index.html": {
       "path": "/"
@@ -16,27 +16,27 @@
     },
     "faq.html": {
       "path": "/faq.html",
-      "title": "FAQ. Not There Yet",
+      "title": "FAQ — Not There Yet",
       "description": "Find answers about Adventures, Road Crews, U.S. and Great Britain road-trip regions, offline play, privacy, and shared-device family play."
     },
     "release-notes.html": {
       "path": "/release-notes.html",
-      "title": "Release Notes. Not There Yet",
+      "title": "Release Notes — Not There Yet",
       "description": "See what’s new in Not There Yet v1.4, including picking up from Home, remembering your Road Crew, and road-trip content for the U.S. and Great Britain."
     },
     "support.html": {
       "path": "/support/",
-      "title": "Support. Not There Yet",
-      "description": "Get help with Not There Yet Adventures, Road Crews, regional content, saved progress, and six family road trip games for iPhone and iPad."
+      "title": "Support — Not There Yet",
+      "description": "Learn how to resume an Adventure, change road-trip regions, or get help with Not There Yet."
     },
     "privacy.html": {
       "path": "/privacy/",
-      "title": "Privacy Policy. Not There Yet",
+      "title": "Privacy Policy — Not There Yet",
       "description": "Learn how Not There Yet keeps gameplay data local, uses no accounts or tracking, and works with Apple backups and static website hosting."
     },
     "age-suitability.html": {
       "path": "/age-suitability.html",
-      "title": "Age Suitability. Not There Yet",
+      "title": "Age Suitability — Not There Yet",
       "description": "Learn about the content, reading needs, and shared-device family play that make Not There Yet suitable for children and mixed-age groups."
     }
   }
