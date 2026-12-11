@@ -13,7 +13,7 @@ test("public pages retain their accessible static foundation", async () => {
     assert.match(html, /<html lang="en">/);
     assert.match(html, /<meta name="viewport"/);
     assert.match(html, /<title>/);
-    assert.match(html, /<main/);
+    assert.match(html, /<main\b[^>]*id="main-content" tabindex="-1"/);
     assert.match(html, /skip-link/);
   }
 });
