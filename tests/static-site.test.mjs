@@ -94,6 +94,16 @@ test("canonical host, attribution, and irreplaceable content stay present", asyn
   assert.equal([...home.matchAll(/assets\/screenshots\//g)].length, 7, "seven product screenshots must remain");
 });
 
+test("plate and alphabet games describe line wins without requiring the full set", async () => {
+  const home = await read("index.html");
+  for (const title of ["License Plate Challenge", "Alphabet Hunt"]) {
+    const description = home.match(new RegExp(`<h3>${title}</h3>\\s*<p>([^<]+)</p>`))?.[1];
+    assert.ok(description, `missing game description for ${title}`);
+    assert.match(description, /\b(line|row|column|diagonal)\b/i, title);
+    assert.doesNotMatch(description, /all 50 states|every letter|all 26 letters/i, title);
+  }
+});
+
 test("all main pages use the Sync33 support mailbox", async () => {
   for (const page of Object.keys(metadata.pages)) {
     const html = await read(page);

@@ -54,8 +54,8 @@ Capitalize **Adventure** only when referring to the product feature: “Start an
 
 Use these canonical game descriptions:
 
-- **License Plate Challenge** (United States) asks players to spot license plates from all 50 states. Use **Number Plate Challenge** when describing the Great Britain version.
-- **Alphabet Hunt:** Find every letter from A to Z on signs, vehicles, and license plates.
+- **License Plate Challenge** — Spot U.S. plates to complete a line on your Bingo board. Choose Great Britain to play Number Plate Challenge.
+- **Alphabet Hunt** — Spot letters on signs, vehicles, and plates. Mark them on your board to complete a row, column, or diagonal.
 - **Vehicle Bingo:** Look for cars, trucks, buses, and other vehicles along the way.
 - **Roadside Oddities:** Discover giant objects, unusual landmarks, funny signs, and other roadside surprises.
 - **Road Chain:** Take turns finding something that starts with the last letter of the previous answer.
